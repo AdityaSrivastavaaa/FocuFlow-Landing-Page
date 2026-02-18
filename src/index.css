@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(
+      1000px 500px at 50% -200px,
+      rgba(99, 102, 241, 0.15),
+      transparent
+    ),
+    radial-gradient(
+      800px 400px at 90% 10%,
+      rgba(139, 92, 246, 0.1),
+      transparent
+    ),
+    #000000;
+}
